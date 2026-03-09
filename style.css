@@ -1,0 +1,72 @@
+h1 {
+  text-align: center;
+  font-family: "Great Vibes", cursive;
+  margin-bottom: 30px;
+  color: #fad1d9;
+  font-size: 48px;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #b6bb79;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-section {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 0 0 300px;
+  padding: 10px;
+  border: 1px solid #6b8f71;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #fad1d9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #55785b;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 300px; /* même largeur que l'input */
+  margin-left: -85px; /* pour aligner avec l'input */
+}
+
+li {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.2);
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 15px;
+  accent-color: #fad1d9;
+  cursor: pointer;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #555;
+}
